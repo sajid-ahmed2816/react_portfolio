@@ -11,7 +11,7 @@
     "generate-embeddings": "node seed/generate-embeddings.js"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "keywords": [],
   "author": "",
