@@ -35,8 +35,8 @@ const qualifications = [
 ];
 
 const experiences = [
-  { year: '09/2024 - 08/2026', position: 'Frontend / React JS Developer', organization: 'MangoTech Solutions' },
-  { year: '09/2023 - 07/2024', position: 'React JS Developer', organization: 'GE Solucions' },
+  { year: '12/2026 - Present', position: 'AI/ML Engineer Intern', organization: 'SoftCr8ors' },
+  { year: '09/2023 - 08/2026', position: 'Frontend / React JS Developer', organization: 'MangoTech Solutions' },
   { year: '01/2023 - 06/2023', position: 'MERN Stack Developer', organization: 'WeSudo' },
 ];
 
